@@ -1,0 +1,39 @@
+# Local configuration (may contain environment-specific settings)
+config/config.env
+
+# Secrets and credentials
+secrets/
+*.token
+*.jks
+*.key
+*.pem
+
+# Runtime artifacts, state, logs, backups, and JDK
+runtime/
+state/
+logs/
+backups/
+jdk-25/
+world/
+fabric-libs/
+libraries/
+.fabric/
+*.jar
+*.log
+*.lock
+*.aot
+*.aotconf
+*.tmp
+runtime-hosts
+
+# Primary source materials and raw logs/player data (never commit)
+mc-article-materials/
+mc-article/
+mc-article-materials.zip
+raw/
+
+# OS / editor / Python caches
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
